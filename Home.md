@@ -8,15 +8,13 @@
 Python 3, zip, texlive-lang-chinese (debian, ubuntu).
 
 
-## 使用方式
-
-### Polygon
+## Polygon
 
 下载 Polygon 比赛的 Package，解压到某个目录，称之为 `<polygon-contest>` 目录。
 如果需要数据等，则建议在 Windows 下运行 `doall.bat`。
 
 
-## DOMjudge
+## 使用方式
 
 ### Repository
 
